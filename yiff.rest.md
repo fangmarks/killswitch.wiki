@@ -3,7 +3,7 @@
 
 Useable Paths: `/yiffrest` or `/furrybot`
 
-Query/Body Variales:
+Query/Body Variables:
 | Variable | Type | Default | Description |
 | -------- | ---- | ------- | ----------- |
 | apikey | `string` | `none` | gets sent to yiff.rest to Identify you. | 
