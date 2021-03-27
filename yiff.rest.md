@@ -11,6 +11,33 @@ Query/Body Variales:
 | endpoint | `string` | `none` | the endpoint of the Category you want |
 | useragent | `string` | `Killswitch/v{Version} (wrwlf.de/killswitch) ` | your custom useragent that gets appended to the default |
 
+Categories (kinds) with Endpoints 
+- animals
+    - birb
+    - blep
+    - lynx
+    - wolf
+- furry
+    - cuddle
+    - flop
+    - boop
+    - fursuit
+    - hold
+    - howl
+    - hug
+    - kiss
+    - lick
+    - propose
+    - nbulge
+    - yiff/gay
+    - yiff/straight
+    - yiff/lesbian
+    - yiff/gynomorph
+
+for any `yiff/` requests, please use `endpoint` within the body instead of the queries 
+
+
+
 ### Example Response 
 ```json
 {
