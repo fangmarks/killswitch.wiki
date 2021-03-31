@@ -7,11 +7,11 @@ Query/Body Variables:
 | Variable | Type | Default | Description |
 | -------- | ---- | ------- | ----------- |
 | apikey | `string` | `none` | gets sent to yiff.rest to Identify you. | 
-| kind | `string`  | `none` | the category you want to use |
+| category | `string`  | `none` | the category you want to use |
 | endpoint | `string` | `none` | the endpoint of the Category you want |
 | useragent | `string` | `Killswitch/v{Version} (wrwlf.de/killswitch) ` | your custom useragent that gets appended to the default |
 
-Categories (kinds) with Endpoints 
+Categories with Endpoints 
 - animals
     - birb
     - blep
